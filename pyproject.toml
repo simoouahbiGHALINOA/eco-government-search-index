@@ -16,3 +16,6 @@ eco-government-search-index = "eco_government_search_index.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.ruff]
+line-length = 100
