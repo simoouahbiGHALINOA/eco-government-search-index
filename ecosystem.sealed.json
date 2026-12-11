@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-government-search-index",
+  "iv": "HGn9611sVgMVKLj4",
+  "authTag": "DyQ2STbUQ5p0HjlUsHnQeA",
+  "ciphertext": "00mLB3vYimGD2jxrNi68qKN7Gvk2QSdtjzdfg-D2vjoDhzapmlLi73A6XOw79idV9eDTUKghVYsdd7Bqx4KnpuCfYc3fk018ljOcJs0DlVWQLcDwrFpl0V4rj2O8cBGHxcE1R0WUH5fqVrlB_fXE9156uFUr6pd80zTYkQNn21oEidOYF1peSX2GUCFXS4s8yWyvDcDXVGRJVBv7aTGMCda-xNoyIDolctxsoA0EbQ-l9-c5KhRjjoNcS6ldrZdeATuB28F_LKKxQSbF_7ykxQc_qqOb7WVHbKbmP3bjdMWiemMNNdBTS46quLxVsHG-lZzAnE-WM6_qAafJ1MfJhbM5NwTy1seSOqgKRfS__w1GSEDLPgDDlZlu-R90j7lRAES501o0Pc_F_eoSXDxz1_8vqIrbvk-w_w_TuNnPjgGLGAmMA-ZUJwfvxPcMnHrA6e1K0VTyUAztpmKAJOzT-tC7U5bpdMSc-LFdHerUMr6fAmzkOrqghAPiwJHGdVEoFFVaLJxDgo0JEXfRuFv5Wc1VAiMf3hOXdwMNblOfR1fkZLDzMxOkSk8pzXVTOLPDaCRtRhRob8u0IPUZUzJvrjargpEqZtM54aHr33cTjSh0odCMtuSD1SJ9BjRK8K87D699Q6uTa282y8Fa5yZQTvxSvMTdatKc_Lh6V7IWm8T1VdCKsQZJueqivDE1d80ia1-mbAcJchxi0Rwwgv0qiDqkD-Hs2eOomqOXodDkP2sr7LFD3P7T7MlUi18xVkjbBwTYqtf7QQ",
+  "encryptedAt": "2026-12-11T07:53:34.474Z"
+}
