@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-government-search-index) | [README](https://github.com/simoouahbiGHALINOA/eco-government-search-index#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-government-search-index/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌊 Government Search Index
+
+**About 🚢:** Validated SQLite FTS5 search for government services and 🔎 public resources with weighted BM25 ranking. | ECO-SYS
+
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-government-search-index/](https://simoouahbighalinoa.github.io/eco-government-search-index/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍜
+
+🐹 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
