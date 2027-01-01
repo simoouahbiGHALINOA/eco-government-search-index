@@ -1,0 +1,21 @@
+:root,
+:root[data-theme='light'],
+:root[data-client],
+:root[data-theme='light'][data-client],
+.eco-public-layout {
+  --eco-brand-accent: #6366F1;
+  --accent: var(--eco-brand-accent);
+  --accent-strong: var(--eco-brand-accent);
+  --accent-light: var(--eco-brand-accent);
+  --accent-secondary: var(--eco-brand-accent);
+  --accent-complement: var(--eco-brand-accent);
+  --accent-dark: var(--eco-brand-accent);
+  --accent-border: rgba(99, 102, 241, 0.45);
+  --accent-border-soft: rgba(99, 102, 241, 0.28);
+  --accent-glow: rgba(99, 102, 241, 0.25);
+  --accent-tint: rgba(99, 102, 241, 0.22);
+  --accent-soft: rgba(99, 102, 241, 0.15);
+}
+.eco-public-layout .primary-button {
+  color: #11131A;
+}
